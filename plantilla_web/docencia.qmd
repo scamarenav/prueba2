@@ -1,0 +1,22 @@
+---
+#title: "Información sobre el curso"
+toc: true
+#self-contained: true
+---
+
+
+
+::: {.callout-important appearance="simple" icon="false"}
+Aquí puedes ver contenido de algunos de los **cursos en los que imparto docencia**.
+:::
+
+
+## Curso 2024-25
+
+- [Estadística I - Grado en GECO](https://www.uv.es/fatwirepub/Satellite/universitat/es/asignaturas-1285846094474.html?idA=36107&idT=1316;2027){target="_blank"}
+
+
+## Curso 2025-2026
+
+
+- [Introducción a los estudios de Turismo - Grado en Turismo](https://www.uv.es/fatwirepub/Satellite/universitat/es/asignaturas-1285846094474.html?idA=35096&idT=1317;2027){target="_blank"}

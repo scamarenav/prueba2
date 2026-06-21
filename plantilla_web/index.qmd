@@ -1,0 +1,56 @@
+---
+title: Soraya Camarena Villar
+image: imagenes/profile.jpg
+about:
+  #- https://quarto.org/docs/websites/website-about.html#templates
+  template: jolla  #- {jolla, solana, trestles}
+  #- https://quarto.org/docs/websites/website-about.html#image
+  image-width: 7em
+  image-shape: rectangle
+  #- https://quarto.org/docs/websites/website-about.html#links
+  links:
+    - icon: envelope
+      text: email
+      url: "mailto:<soraya.camarena@uv.es>"
+    - icon: google
+      text: Google Scholar
+      href: https://scholar.google.es/citations?user=HKucGVsAAAAJ&hl=es
+      target: _blank
+    - icon: globe
+      text: ORCID
+      href: https://orcid.org/0009-0009-8073-4429
+      target: _blank
+    - icon: github
+      text: Github
+      href: https://github.com/scamarenav
+      target: _blank
+
+
+    #- text:  '<img src="imagenes/uv.jpeg" alt="Logo de la UV" width=50px" border="0" style="vertical-align:bottom" >'
+      #href: https://www.uv.es
+      
+format:
+  html:
+    code-tools: false
+---
+
+<br><br>
+
+Mi nombre es Soraya Camarena Villar. Soy investigadora en formación en el [Instituto Interuniversitario de Desarrollo Local](https://www.uv.es/institut-interuniversitari-desenvolupament-local/ca/institut-interuniversitari-desenvolupament-local.html) de la **Universitat de València**. 
+
+<br>
+
+Aquí puedes encontrar detalles sobre mi ...
+
+- [docencia](docencia.qmd)
+
+- [investigación](investigacion.qmd) 
+
+- [ejercicios resueltos](otras-cosas.qmd)
+
+- [Mi blog para anotar lo que voy aprendiendo](blog.qmd)
+
+
+
+<br>
+

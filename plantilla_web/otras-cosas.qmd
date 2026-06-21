@@ -1,0 +1,18 @@
+---
+#title: "Videos tutoriales y ejercicios resueltos"
+toc: true
+#self-contained: true
+---
+
+# Aquí voy a subir algunos video tutoriales y documentos resolviendo ejercicios de clase
+
+<br>
+
+## Estadística I
+
+-   [Video - Resolviendo un ejercicio de distribución binormal](https://youtu.be/j99IPYMPYPY){target="_blank"}. 
+
+-   [Ejercicios del tema 5 resueltos](/plantilla_web/docs/blog/T5_resueltos.pdf){target="_blank"}
+
+-   [Ejercicios del tema 5 y 6 resueltos](/plantilla_web/docs/blog/T5Y6_resueltos.pdf){target="_blank"}
+

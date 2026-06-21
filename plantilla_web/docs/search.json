@@ -1,0 +1,93 @@
+[
+  {
+    "objectID": "otras-cosas.html",
+    "href": "otras-cosas.html",
+    "title": "Aquí voy a subir algunos video tutoriales y documentos resolviendo ejercicios de clase",
+    "section": "",
+    "text": "Video - Resolviendo un ejercicio de distribución binormal.\nEjercicios del tema 5 resueltos\nEjercicios del tema 5 y 6 resueltos"
+  },
+  {
+    "objectID": "otras-cosas.html#estadística-i",
+    "href": "otras-cosas.html#estadística-i",
+    "title": "Aquí voy a subir algunos video tutoriales y documentos resolviendo ejercicios de clase",
+    "section": "",
+    "text": "Video - Resolviendo un ejercicio de distribución binormal.\nEjercicios del tema 5 resueltos\nEjercicios del tema 5 y 6 resueltos"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Soraya Camarena Villar",
+    "section": "",
+    "text": "Mi nombre es Soraya Camarena Villar. Soy investigadora en formación en el Instituto Interuniversitario de Desarrollo Local de la Universitat de València.\n\nAquí puedes encontrar detalles sobre mi …\n\ndocencia\ninvestigación\nejercicios resueltos\nMi blog para anotar lo que voy aprendiendo"
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "TIL (today I learned)",
+    "section": "",
+    "text": "¿Qué son R, RStudio y Quarto?\n\n\n\nreproducibilidad\n\n\n\nEn el curso usaremos 3 programas: R, RStudio y Quarto, así que la primera tarea es saber qué son y para qué sirven: conviene saber diferenciar entre ellos.\n\n\n\n\n\n2 ene 2023\n\n7 minutos\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "blog/02_que-es-quarto.html",
+    "href": "blog/02_que-es-quarto.html",
+    "title": "¿Qué son R, RStudio y Quarto?",
+    "section": "",
+    "text": "En el curso usaremos R, RStudio y Quarto. Los 3 son programas de ordenador, pero son muy diferentes. Conviene diferenciarlos y saber para qué sirve cada uno. Trato de explicarlo."
+  },
+  {
+    "objectID": "blog/02_que-es-quarto.html#qué-es-r",
+    "href": "blog/02_que-es-quarto.html#qué-es-r",
+    "title": "¿Qué son R, RStudio y Quarto?",
+    "section": "¿Qué es R?",
+    "text": "¿Qué es R?\nR es un programa de ordenador, una pieza de software, pero principalmente es un lenguaje de programación y un entorno para hacer estadística o ciencia de datos.\nLa página oficial de R dice que:\n\nR is a language and environment for statistical computing and graphics.\n\nActualmente R es el principal lenguaje usado (junto con Phyton) en el campo de la estadística y la ciencia de datos.\nR fue creado por 2 profesores de la universidad de Auckcland: Ross Ihaka y Robert Gentleman. Algunos dicen que el nombre R viene de sus iniciales, otros piensan que se debe a que para crear R se basaron en el lenguaje S1. Quizás se deba a las 2 cosas.\nR. Ihaka y R. Gentleman crearon R en 1993 con el objetivo de tener un programa para enseñar estadística en sus clases. En 1995 decidieron que R pasase a ser a dominio público, de forma que actualmente es un proyecto GNU con licencia GPL; es decir, es software libre.\nEn 1997 se creo un “consejo de sabios” (The R Core Team) para desarrollar y extender las capacidades de R. La primera versión oficial de R, la 1.0.0 vio la luz en febrero de 2000.\nActualmente el entorno R es el resultado de toda una comunidad de usuarios.\n\n\n\n\n\n\nAdvertencia¿R o Phyton?\n\n\n\n\n\nEn la actualidad, en el campo de la ciencia de datos, hay 2 alternativas, Phyton o R. De hecho hay un intenso debate sobre cual es más adecuado. Hay muchas opiniones al respecto, pero yo he seleccionado esta y esta, aunque la verdad, tampoco es necesario elegir un sólo lenguaje, R y Phyton pueden colaborar.\nR se está convirtiendo en el software estadístico de referencia en la mayoría de los centros de investigación y universidades, y su uso se está extendiendo también dentro de la empresa privada. Entre las empresas que usan R están: Google, Facebook, Twitter, Microsoft, IBM, Uber, Ford, Airbnb, American Express, Barclays Bank, Bank of America y muchas otras. Aquí o aquí puedes encontrar un listado más completo.\nCreo que en la actualidad R es el mejor programa para iniciarse y hacer análisis de datos. Si no me acabas de creer, o quieres leer algo sobre la importancia y capacidades de R puedes hacerlo aquí o aquí, o aquí o más recientemente aquí. Elmo lo tiene super-claro:\n\n\n\nElmo prefiere R\n\n\nSi te gustan los rankings de lenguajes de programación, aquí tienes uno, de enero de 2020, en el Phyton está en segundo lugar mientras que R está en el puesto 13. Esto es lo que que se decía de R:\n\nIn our first run of these rankings, R placed 17th. All these years later it jumps two spots from the last quarter’s edition up to #13. In the interim, it has ranked as high as 12th but mostly commonly is found in the 13-15 range. Given the language’s specialized focus, this is likely its effective ceiling, but it’s also an illustration of the remarkable popularity of a language whose usage is restricted for all intents and purposes to a single domain – those who work with and operate on data. R’s success is an example of the power of an academia-supported community to elevate a language beyond its expected threshold, and it is notable that the aforementioned growth of Python and its expansion into data analytics has not observably come at the expense of traction in R.\n\nEl ranking más actual puedes verlo aquí.\nPara hacerte una idea de las capacidades de R puedes visitar:\n\nListado de paquetes R agrupados por temática\nAwesome R learning resources\nAwesome R\nRviews: un blog sobre R. cada mes promocionan 4o paquetes nuevos, por ejemplo este\nRweekly: publicación semanal sobre novedades en el mundo R.\nBig Book of R: libro electrónico con multitud de recursos sobre R.\n\n¿Aprender R es complicado? No, bueno, ya hablaré de eso en clase. No mires el siguiente tweet:\n\n\n\nR is easy"
+  },
+  {
+    "objectID": "blog/02_que-es-quarto.html#qué-es-rstudio",
+    "href": "blog/02_que-es-quarto.html#qué-es-rstudio",
+    "title": "¿Qué son R, RStudio y Quarto?",
+    "section": "¿Qué es RStudio?",
+    "text": "¿Qué es RStudio?\nSí, es un programa de ordenador, pero no es un programa para hacer estadística ni es un lenguaje de programación. RStudio nos servirá para poder interactuar con R de forma más cómoda y eficiente.\nPara entenderlo: cuando hacemos un análisis estadístico, R es el que hace los cálculos, gráficos etc… R lo hace todo pero le damos las ordenes a R a través de RStudio. RStudio es una interfaz para acceder a R de manera más cómoda. Técnicamente RStudio es un IDE (Integrated development environment) diseñado especialmente para R. Intuitivamente es un programa que nos facilita dar nuestras ordenes a R: si R y RStudio formasen parte de un coche, R sería el motor y Rstudio el volante y los pedales.\nRStudio fue creado en 2011 y actualmente es el entorno, o IDE, más usado para programar con R.\nTodavía no sabemos que es Quarto, pero RStudio nos facilita la interacción tanto con R como con Quarto. Son ellos, son R y Quarto, los que harán el “trabajo duro”, concretamente R hará los cálculos, si es que nuestro documento/informe es de índole cuantitativo, y Quarto generará el documento final, ya sea este un tutorial, unas slides, página web, etc …\nA pesar de que Quarto y R son los que generan los resultados, nosotros no veremos habitualmente a estos dos programas, porque interactuaremos con ellos a través de RStudio."
+  },
+  {
+    "objectID": "blog/02_que-es-quarto.html#qué-es-quarto",
+    "href": "blog/02_que-es-quarto.html#qué-es-quarto",
+    "title": "¿Qué son R, RStudio y Quarto?",
+    "section": "¿Qué es Quarto?",
+    "text": "¿Qué es Quarto?\nSí, también es un programa de ordenador, por tanto tenemos que instalarlo.\nEs un programa sin interfaz gráfica (sin menús ni ventanas). Se maneja a través la Terminal con lineas de comandos, así que técnicamente es un programa de tipo CLI (command line interface), pero no sufras porque (casi siempre) interactuaremos con él a través de RStudio.\nQuarto es un programa para confeccionar documentos, documentos reproducibles. Se trata de escribir las ordenes que generan el documento en un archivo (source document) para que Quarto al procesarlo genere el documento final. Este documento final puede ser de diferentes tipos (tutoriales, informes, slides, webs, blogs, …) y formatos (html, pdf, docx, …).\nParece complicado pero enseguida verás que es easy-peasy-lemon-squeezy!!\nEn la página oficial de Quarto se dice que:\n\nQuarto® is an open-source scientific and technical publishing system built on Pandoc\n\nEs un programa de código abierto que sirve para escribir documentos (en sentido amplio) de carácter técnico y científico; y sí, usa Pandoc que es … otro programa!!\nQuarto es la segunda generación de Rmarkdown (otro entorno para hacer documentos técnicos) y podemos pensar que su anuncio semi-oficial se hizo con este post de Allison Hill, aunque su presentación a la sociedad y puesta de largo fue en el congreso rstudio::conf(2022).\nActualmente Quarto está en proceso de implantación por la comunidad R (pero también en las comunidades de Phyton y Julia) y es de esperar que cabe sustituyendo completamente al anterior sistema, Rmarkdown.\n\n\n\n\n\n\nAdvertenciaUn poco de historia: en un principio fueron los dinosaurios, luego Rmarkdown\n\n\n\n\n\nQuarto es la segunda generación de Rmarkdown y es el objeto de estudio del curso, así que ya lo veremos\nQuarto y Rmarkdown sirven para confeccionar documentos, especialmente documentos científico-técnicos. Estos documentos serán reproducibles.\nLa idea de documentos reproducibles viene de Literate Programming de Donald Knuth\nEn R siempre ha habido estas herramientas Sweave, pero después knitr"
+  },
+  {
+    "objectID": "blog/02_que-es-quarto.html#footnotes",
+    "href": "blog/02_que-es-quarto.html#footnotes",
+    "title": "¿Qué son R, RStudio y Quarto?",
+    "section": "Notas",
+    "text": "Notas\n\n\nUn programa para hacer estadística creado en los Bell Labs por John Chambers entre otros↩︎"
+  },
+  {
+    "objectID": "docencia.html",
+    "href": "docencia.html",
+    "title": "Materiales de docencia y trabajos de investigación",
+    "section": "",
+    "text": "Aquí puedes ver contenido de algunos de los cursos en los que imparto docencia."
+  },
+  {
+    "objectID": "docencia.html#curso-2024-25",
+    "href": "docencia.html#curso-2024-25",
+    "title": "Materiales de docencia y trabajos de investigación",
+    "section": "Curso 2024-25",
+    "text": "Curso 2024-25\n\nEstadística I - Grado en GECO"
+  },
+  {
+    "objectID": "docencia.html#curso-2025-2026",
+    "href": "docencia.html#curso-2025-2026",
+    "title": "Materiales de docencia y trabajos de investigación",
+    "section": "Curso 2025-2026",
+    "text": "Curso 2025-2026\n\nIntroducción a los estudios de Turismo - Grado en Turismo"
+  },
+  {
+    "objectID": "investigacion.html",
+    "href": "investigacion.html",
+    "title": "Investigación",
+    "section": "",
+    "text": "Mi investigación se ha centrado principalmente en tres áreas: las cooperación internacional, las desigualdades de género y las migraciones de menores no acompañados.\n\n\n\nActualmente realizo una tesis doctoral dentro del programa en Cooperación internacional y desarrollo local. Mi tesis trata sobre los factores que inciden en las migraciones de adolescentes y menores no acompañados.\n\nEn paralelo, colaboro en un proyecto de innovación docente en el que tratamos de abordar el sesgo de género en tareas domésticas y de cuidados. Esta actividad se realiza en los grados de ADE+Turismo y BIA en las materias de Estadística I y Técnicas de muestreo.\n \n\nMis perfiles:\n\nOrcid\nGoogle Scholar\nResearchGate\n\n\n\n\nMis publicaciones:\n\nCamarena Villar, S., & Pérez Cosín, J. V. (2025). Impacto de la brecha digital en el acceso al ingreso mínimo vital. Inclusión digital: investigación, estrategias y respuestas desde la acción, la educación y las políticas públicas, 2025, ISBN 979-13-7006-748-9, págs. 323-328, 323-328. https://dialnet.unirioja.es/servlet/articulo?codigo=10449919\nGover, P. J., & Villar, S. C. (2024). Prisons and ageing: Inequalities from the cradle to the grave. En Research Handbook on Inequalities in Later Life (pp. 104-119). Edward Elgar Publishing. https://www.elgaronline.com/edcollchap/book/9781789907247/book-part-9781789907247-14.xml"
+  }
+]
